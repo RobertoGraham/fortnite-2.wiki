@@ -1,6 +1,6 @@
 ## Acquiring an instance of `FilterableStatisticV2`
 
-### Using `StatisticResource.findAllByAccountId(String, ZonedDateTime, ZonedDateTime)`
+### Using `findAllByAccountId`
 
 ```java
 final var filterableStatisticV2 = fortnite.statistic()
@@ -15,7 +15,7 @@ final var filterableStatisticV2 = fortnite.statistic()
     .orElseThrow();
 ```
 
-### Using `StatisticResource.findAllByAccount(Account, ZonedDateTime, ZonedDataTime)`
+### Using `findAllByAccount`
 
 ```java
 final var filterableStatisticV2 = fortnite.statistic()
@@ -29,7 +29,7 @@ final var filterableStatisticV2 = fortnite.statistic()
     .orElseThrow();
 ```
 
-### Using `StatisticResource.findAllBySessionAccountId(ZonedDateTime, ZonedDataTime)`
+### Using `findAllBySessionAccountId`
 
 ```java
 final var filterableStatisticV2 = fortnite.statistic()
